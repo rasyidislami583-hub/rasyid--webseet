@@ -1,0 +1,50 @@
+body{
+    background: linear-gradient(#FF0000 0%, #00BFFF 40%, #bf00ff 100%);
+}
+.profile{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 100px;
+}
+.profileImage{
+    width: 200px;
+
+}
+
+.profile h2 {
+    color: white;
+}
+
+.profile h5 {
+    color: white;
+    transform: translateY(-13px);
+}
+
+.BIODATA{
+    background: linear-gradient(#f9f9f9 0%, #ffffffd5 40%, #ffffff05 100%);
+    padding-bottom:300px;
+    padding-top: 55px;
+}
+.achievemnt{
+padding-top: 55px;
+}
+
+.row{
+    padding: 0% 10px;
+}
+
+.footer{
+    background-color: white;
+    padding-bottom: 20px;
+}
+.CONTACT a {
+   color: black;
+   font-size: 35px;
+}
+
+.watermark {
+    padding-top: 35px;
+}
+
